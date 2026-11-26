@@ -1,0 +1,93 @@
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ID selector */
+#page-title {
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Element selector */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+nav img {
+    vertical-align: middle;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+/* Reusable class selector */
+.content-section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Section headings */
+section h2 {
+    color: #2563eb;
+}
+
+/* Profile image */
+main img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #24527a;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
