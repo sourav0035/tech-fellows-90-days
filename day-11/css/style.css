@@ -1,0 +1,139 @@
+/* Task 7: CSS variables */
+:root {
+  --primary: #1d4ed8; /* changed from #0f766e to test everything updating */
+  --accent: #f97316;
+  --bg: #f8fafc;
+  --text: #1e293b;
+}
+
+/* Task 1: Inheritance */
+body {
+  color: #333; /* inherited by h1, p, ul, li */
+  font-family: Arial;
+  border: 2px solid black; /* not inherited by child elements */
+  background-color: var(--bg);
+  padding: 16px;
+}
+
+a {
+  color: inherit; /* makes the link take the paragraph's #333 color */
+}
+
+/* Task 2: Specificity battle */
+p {
+  color: red; /* element selector (0,0,1) */
+}
+
+.note {
+  color: blue !important; /* !important beats ID selector, so final color is blue */
+}
+
+#msg {
+  color: green; /* expected green first because ID (1,0,0) beats p and .note */
+}
+
+p.note {
+  color: purple; /* specificity (0,1,1) - stronger than .note, still weaker than #msg */
+}
+
+/* Task 3: Source order */
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: orange;
+  margin: 15px 0;
+}
+
+.box {
+  background-color: steelblue; /* wins because it comes second; swapping makes orange win */
+}
+
+/* Task 4: Color formats */
+.color-box {
+  width: 120px;
+  height: 60px;
+  color: white;
+  display: inline-block;
+  text-align: center;
+  line-height: 60px;
+  margin: 4px;
+}
+
+.c-named { background-color: blue; } /* named */
+.c-hex { background-color: #0000ff; } /* 6-digit HEX */
+.c-hex3 { background-color: #00f; } /* 3-digit HEX */
+.c-rgb { background-color: rgb(0, 0, 255); } /* RGB */
+.c-rgba { background-color: rgba(0, 0, 255, 0.5); color: black; } /* RGBA 50% */
+.c-hsl { background-color: hsl(240, 100%, 50%); } /* HSL */
+
+/* Task 5: HSL shades */
+.shade {
+  width: 100px;
+  height: 60px;
+  display: inline-block;
+  text-align: center;
+  line-height: 60px;
+  margin: 4px;
+}
+
+.s1 { background-color: hsl(210, 60%, 20%); color: white; } /* 20% lightness */
+.s2 { background-color: hsl(210, 60%, 35%); color: white; } /* 35% lightness */
+.s3 { background-color: hsl(210, 60%, 50%); color: white; } /* 50% lightness */
+.s4 { background-color: hsl(210, 60%, 65%); } /* 65% lightness */
+.s5 { background-color: hsl(210, 60%, 80%); } /* 80% lightness */
+
+/* Task 6: Transparency */
+.bg-wrap {
+  background-color: #e11d48;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.box-rgba {
+  background-color: rgba(255, 255, 255, 0.5); /* text stays solid */
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.box-opacity {
+  background-color: white;
+  opacity: 0.5; /* makes both background and text transparent */
+  padding: 12px;
+}
+
+/* Task 7: Using variables */
+.heading {
+  color: var(--primary);
+}
+
+.btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--accent);
+}
+
+/* Task 8: Debug challenge */
+/* 6 mistakes fixed:
+   1. highlight was missing a dot (.highlight)
+   2. #ffff0 only had 5 digits (changed to #ffff00)
+   3. colour spelled wrong (changed to color)
+   4. missing semicolon after darkblue
+   5. rgb(300, 0, 0) exceeded max 255 (changed to 255)
+   6. centre spelled wrong (changed to center)
+*/
+.highlight {
+  background-color: #ffff00;
+  color: darkblue;
+  font-size: 20px;
+}
+
+#title {
+  color: rgb(255, 0, 0);
+  text-align: center;
+}
