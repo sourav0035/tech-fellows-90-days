@@ -1,0 +1,250 @@
+
+/* Task 1: Font Stacks */
+
+/* Sans-serif font stack with three fonts. */
+.sans {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+/* Serif font stack with three fonts. */
+.serif {
+    font-family: Georgia, "Times New Roman", Garamond, serif;
+}
+
+/* Monospace font stack with three fonts. */
+.mono {
+    font-family: "Courier New", Consolas, Monaco, monospace;
+}
+
+
+/* Task 2: Google Fonts and Variables */
+
+/* Define Google Font variables with fallback fonts. */
+:root {
+    --font-heading: "Poppins", Arial, sans-serif;
+    --font-body: "Open Sans", Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+
+/* Task 3: Units */
+
+.unit-parent {
+    font-size: 20px;
+}
+
+/* Expected size: 1.5em = 30px (20 x 1.5). */
+.em-text {
+    font-size: 1.5em;
+}
+
+/* Expected size: 1.5rem = 24px (assuming root is 16px). */
+.rem-text {
+    font-size: 1.5rem;
+}
+
+/* Nested element becomes 30px (20 x 1.5). */
+.nested-em {
+    font-size: 1.5em;
+}
+
+/* Nested paragraph becomes 45px (30 x 1.5). */
+.nested-em p {
+    font-size: 1.5em;
+}
+
+
+/* Task 4: Type Scale and Readability */
+
+/* Heading sizes use rem units. */
+section h1 {
+    font-size: 2.5rem;
+}
+
+section h2 {
+    font-size: 2rem;
+}
+
+section h3 {
+    font-size: 1.5rem;
+}
+
+section h4 {
+    font-size: 1.25rem;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Limit paragraph width for better readability. */
+.long-text {
+    font-size: 1rem;
+    max-width: 65ch;
+}
+
+/* Test this value: line-height: 1.6px;
+   It makes lines too close together.
+   Keep line-height: 1.6 for the final result. */
+
+
+/* Task 5: Text Properties */
+
+.card {
+    background-color: #f1f5f9;
+    padding: 20px;
+    max-width: 500px;
+    margin: 20px 0;
+}
+
+.card-title {
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 2px 2px 3px gray;
+}
+
+.subtitle {
+    font-style: italic;
+}
+
+.indent-text {
+    text-indent: 2rem;
+}
+
+/* Compare four different font weights. */
+.weight300 {
+    font-weight: 300;
+}
+
+.weight400 {
+    font-weight: 400;
+}
+
+.weight600 {
+    font-weight: 600;
+}
+
+.weight700 {
+    font-weight: 700;
+}
+
+
+/* Task 6: Link States */
+
+/* First test the wrong order:
+   a:hover before a:visited.
+   A visited link may not show the hover color because
+   both selectors have the same specificity. */
+
+/* Final correct order: LVHFA. */
+
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:focus {
+    outline: 2px solid orange;
+}
+
+a:active {
+    color: green;
+}
+
+/* Order matters because these link-state selectors
+   have equal specificity. Later matching rules can win. */
+
+
+/* Task 7: Form Typography */
+
+/* Form controls inherit the body's font settings. */
+input,
+textarea,
+select,
+button {
+    font: inherit;
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+/* Style placeholder text. */
+input::placeholder {
+    color: gray;
+    font-style: italic;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+
+/* Task 8: Debug Challenge */
+
+/* Mistake 1: Add a comma between Poppins and sans-serif. */
+body {
+    font-family: Poppins, sans-serif;
+
+    /* Mistake 2: Add px to the font-size value. */
+    font-size: 16px;
+
+    /* Mistake 3: Use unitless 1.6 for readable line spacing. */
+    line-height: 1.6;
+}
+
+.debug-heading {
+    /* Mistake 4: font-weight must not use px. */
+    font-weight: 800;
+
+    /* Mistake 5: Correct value is capitalize. */
+    text-transform: capitalize;
+}
+
+.debug-text {
+    /* Mistake 6: Remove the space before rem. */
+    font-size: 1.2rem;
+
+    /* Mistake 7: Add a unit to letter-spacing. */
+    letter-spacing: 2px;
+}
+
+
+/* General page styling */
+
+section {
+    border: 1px solid #dddddd;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+form {
+    max-width: 400px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
