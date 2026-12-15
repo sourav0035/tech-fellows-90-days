@@ -1,0 +1,240 @@
+
+/* Task 1: Box Anatomy */
+
+/* Content = 200px x 100px.
+   Padding box = 240px x 140px.
+   Visible border box = 250px x 150px.
+   Total space including margin = 310px x 210px. */
+.box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid navy;
+    margin: 30px;
+    background-color: lightblue;
+}
+
+
+/* Task 2: Box Sizing */
+
+/* With content-box, width 200px is only the content width.
+   With border-box, total visible width is 200px.
+   Content width becomes 150px after padding and border. */
+.border-box {
+    box-sizing: border-box;
+    background-color: lightgreen;
+}
+
+/* Global reset: all elements use border-box sizing. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+/* Task 3: Padding Shorthand */
+
+.padding-box {
+    background-color: lightyellow;
+    border: 2px solid black;
+    margin: 15px 0;
+}
+
+/* Top: 10px, Right: 10px, Bottom: 10px, Left: 10px. */
+.padding1 {
+    padding: 10px;
+}
+
+/* Top: 10px, Right: 30px, Bottom: 10px, Left: 30px. */
+.padding2 {
+    padding: 10px 30px;
+}
+
+/* Top: 10px, Right: 30px, Bottom: 20px, Left: 30px. */
+.padding3 {
+    padding: 10px 30px 20px;
+}
+
+/* Top: 5px, Right: 10px, Bottom: 15px, Left: 20px. */
+.padding4 {
+    padding: 5px 10px 15px 20px;
+}
+
+
+/* Task 4: Centering with Max Width */
+
+/* Responsive container adjusts to smaller screens. */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid black;
+    padding: 15px;
+    background-color: lightblue;
+}
+
+/* Fixed width container may overflow on narrow screens. */
+.fixed-container {
+    width: 600px;
+    margin: 20px auto;
+    border: 1px solid red;
+    padding: 15px;
+    background-color: lightyellow;
+}
+
+
+/* Task 5: Margin Collapsing */
+
+/* Expected gap: 60px (40px + 20px).
+   Actual gap: 40px because vertical margins collapse
+   and the larger margin wins. */
+.first-paragraph {
+    margin-bottom: 40px;
+    background-color: lightblue;
+}
+
+.second-paragraph {
+    margin-top: 20px;
+    background-color: lightgreen;
+}
+
+
+/* Task 6: Inline vs Block */
+
+/* Inline elements ignore width, height and vertical margins. */
+.inline-item {
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: lightblue;
+}
+
+/* Inline-block respects width, height and margins. */
+.inline-block-item {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: lightgreen;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Make the link look like a button. */
+.button-link {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: navy;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+
+/* Task 7: Borders, Radius and Shadow */
+
+/* Card with border, rounded corners and shadow. */
+.card {
+    border: 2px solid navy;
+    border-bottom: 4px solid orange;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Create a circle with 100px width and height. */
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: royalblue;
+    margin: 20px;
+}
+
+
+/* Task 8: Form Spacing */
+
+/* Define reusable spacing variables. */
+:root {
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 16px;
+    --space-4: 24px;
+}
+
+/* Form field spacing uses CSS variables. */
+.spacing-form {
+    max-width: 400px;
+}
+
+.field {
+    margin-bottom: var(--space-3);
+}
+
+.field label {
+    display: block;
+    margin-bottom: var(--space-2);
+}
+
+/* First test without border-box:
+   content-box plus padding can make the input wider than its parent. */
+.field input {
+    box-sizing: content-box;
+    width: 100%;
+    padding: 0.75rem;
+}
+
+/* Fix: border-box keeps the input within the parent width. */
+.field input {
+    box-sizing: border-box;
+}
+
+.spacing-form button {
+    padding: var(--space-2) var(--space-4);
+    background-color: navy;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* Task 9: Debug Challenge */
+
+/* Mistake 1: Width needs a unit, such as px. */
+/* Mistake 2: Padding shorthand accepts one to four values, not five. */
+/* Mistake 3: Use auto instead of center for horizontal margin. */
+/* Mistake 4: Border shorthand has only width, style and color. */
+/* Mistake 5: Border-radius needs a unit such as px. */
+/* Mistake 6: Use border-box instead of border. */
+
+.debug-card {
+    width: 300px;
+    padding: 10px 20px 30px 40px;
+    margin: 0 auto;
+    border: 2px solid red;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: lightyellow;
+}
+
+
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding: 20px;
+    background-color: #f4f7fb;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
