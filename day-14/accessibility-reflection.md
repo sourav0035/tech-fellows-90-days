@@ -1,0 +1,4 @@
+
+# Accessibility Reflection
+
+My student registration form uses HTML labels to make each form field easier to identify. Every label is connected to its input using matching for and id attributes. I used appropriate input types for name, email, phone, date of birth, password, age and website. Fieldsets and legends organize related form controls into meaningful groups. I also added keyboard focus styles so users can identify the currently selected field. The password hint uses aria-describedby to provide additional information. I tested the form using keyboard navigation and checked its accessibility using Lighthouse and the W3C HTML Validator. My Lighthouse accessibility score was 100. The W3C validator showed no errors or warnings. These improvements make the form easier to understand and navigate. I learned that accessibility is an important part of creating user-friendly websites.
