@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 15 - Display, Position and z-index</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Task 6 and Task 8: Sticky header and anchor navigation -->
+    <header class="header">
+        <h1>Day 15 CSS Practice</h1>
+
+        <nav>
+            <a href="#task1">Task 1</a>
+            <a href="#task2">Task 2</a>
+            <a href="#task3">Task 3</a>
+            <a href="#task4">Task 4</a>
+            <a href="#task5">Task 5</a>
+            <a href="#task6">Task 6</a>
+            <a href="#task7">Task 7</a>
+            <a href="#task8">Task 8</a>
+            <a href="#task9">Task 9</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Task 1: Three ways to hide -->
+        <section id="task1">
+            <h2>Task 1: Three Ways to Hide</h2>
+
+            <h3>Display None</h3>
+            <div class="hide-box">Box 1</div>
+            <div class="hide-box display-hidden">Box 2</div>
+            <div class="hide-box">Box 3</div>
+
+            <h3>Visibility Hidden</h3>
+            <div class="hide-box">Box 1</div>
+            <div class="hide-box visibility-hidden">Box 2</div>
+            <div class="hide-box">Box 3</div>
+
+            <h3>Opacity Zero</h3>
+            <div class="hide-box">Box 1</div>
+            <div class="hide-box opacity-hidden">Box 2</div>
+            <div class="hide-box">Box 3</div>
+        </section>
+
+        <!-- Task 2: Relative position -->
+        <section id="task2">
+            <h2>Task 2: Relative Position</h2>
+
+            <div class="relative-demo">
+                <div class="position-box">Box 1</div>
+                <div class="position-box moved-box">Box 2</div>
+                <div class="position-box">Box 3</div>
+            </div>
+        </section>
+
+        <!-- Task 3: Absolute badge -->
+        <section id="task3">
+            <h2>Task 3: Absolute Badge</h2>
+
+            <div class="card">
+                <span class="badge">New</span>
+                <h3>Student Card</h3>
+                <p>This is a student information card.</p>
+            </div>
+        </section>
+
+        <!-- Task 4: Centering and overlay -->
+        <section id="task4">
+            <h2>Task 4: Centering and Overlay</h2>
+
+            <div class="overlay-container">
+                <div class="overlay"></div>
+                <div class="center-text">Centered Text</div>
+            </div>
+        </section>
+
+        <!-- Task 5: Fixed button -->
+        <section id="task5">
+            <h2>Task 5: Fixed Button</h2>
+
+            <p>Paragraph 1: CSS is used to style web pages.</p>
+            <p>Paragraph 2: Display controls how elements appear.</p>
+            <p>Paragraph 3: Position controls element placement.</p>
+            <p>Paragraph 4: Relative positioning moves an element visually.</p>
+            <p>Paragraph 5: Absolute positioning uses a positioned ancestor.</p>
+            <p>Paragraph 6: Fixed elements stay in the browser window.</p>
+            <p>Paragraph 7: Sticky elements stick while scrolling.</p>
+            <p>Paragraph 8: z-index controls overlapping elements.</p>
+        </section>
+
+        <!-- Task 6: Sticky header -->
+        <section id="task6">
+            <h2>Task 6: Sticky Header</h2>
+            <p>Scroll the page to observe the sticky header.</p>
+            <p>The header stays at the top while scrolling.</p>
+        </section>
+
+        <!-- Task 7: z-index -->
+        <section id="task7">
+            <h2>Task 7: z-index</h2>
+
+            <div class="stack-container">
+                <div class="stack-box stack-one">z-index 1</div>
+                <div class="stack-box stack-two">z-index 2</div>
+                <div class="stack-box stack-three">z-index 3</div>
+            </div>
+
+            <div class="static-box">Static Box</div>
+        </section>
+
+        <!-- Task 8: Anchor links -->
+        <section id="task8">
+            <h2>Task 8: Anchor Links</h2>
+
+            <nav class="section-nav">
+                <a href="#section1">Section 1</a>
+                <a href="#section2">Section 2</a>
+                <a href="#section3">Section 3</a>
+                <a href="#section4">Section 4</a>
+            </nav>
+
+            <article id="section1" class="anchor-box">
+                <h3>Section 1</h3>
+                <p>This is the first section.</p>
+            </article>
+
+            <article id="section2" class="anchor-box">
+                <h3>Section 2</h3>
+                <p>This is the second section.</p>
+            </article>
+
+            <article id="section3" class="anchor-box">
+                <h3>Section 3</h3>
+                <p>This is the third section.</p>
+            </article>
+
+            <article id="section4" class="anchor-box">
+                <h3>Section 4</h3>
+                <p>This is the fourth section.</p>
+            </article>
+        </section>
+
+        <!-- Task 9: Debug challenge -->
+        <section id="task9">
+            <h2>Task 9: Debug Challenge</h2>
+
+            <div class="debug-header">Debug Header</div>
+
+            <div class="debug-card">
+                <span class="debug-badge">New</span>
+                <p>Debug Card</p>
+            </div>
+
+            <div class="debug-modal">Modal Example</div>
+
+            <div class="debug-box">Debug Box</div>
+        </section>
+
+    </main>
+
+    <!-- Task 5: Fixed back to top link -->
+    <a href="#" class="back-to-top">Back to Top</a>
+
+    <footer>
+        <p>Tech Fellows - Day 15 CSS Practice</p>
+    </footer>
+
+</body>
+</html>

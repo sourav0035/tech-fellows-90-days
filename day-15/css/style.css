@@ -1,0 +1,297 @@
+
+/* General CSS */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+/* Task 1: Three ways to hide */
+
+.hide-box {
+    display: inline-block;
+    width: 100px;
+    padding: 20px;
+    margin: 10px;
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+}
+
+.display-hidden {
+    display: none;
+}
+
+/* display:none removes the box and its space.
+   The box cannot be clicked. */
+
+.visibility-hidden {
+    visibility: hidden;
+}
+
+/* visibility:hidden hides the box but keeps its space.
+   The box cannot be clicked. */
+
+.opacity-hidden {
+    opacity: 0;
+}
+
+/* opacity:0 makes the box transparent but keeps its space.
+   The box can still be clicked. */
+
+/* Task 2: Relative position */
+
+.relative-demo {
+    margin: 30px 0;
+}
+
+.position-box {
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    background-color: #0d9488;
+    color: white;
+}
+
+.moved-box {
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+/* Relative positioning moves the box from its original place.
+   Its original space remains, so neighboring boxes do not move.
+   With position:static, top and left have no effect. */
+
+/* Task 3: Absolute badge */
+
+.card {
+    position: relative;
+    width: 300px;
+    padding: 30px;
+    margin: 30px 0;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    padding: 8px 15px;
+    background-color: red;
+    color: white;
+}
+
+/* position:relative makes the card the badge's positioning reference.
+   Without it, the badge uses another positioned ancestor or the initial containing block. */
+
+/* Task 4: Centering and overlay */
+
+.overlay-container {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    margin: 30px 0;
+    background-color: #38bdf8;
+}
+
+.center-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 1;
+}
+
+/* top and left move text to the center.
+   translate shifts it back by half of its own size. */
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* inset:0 makes the overlay cover the complete container.
+   z-index keeps the text above the overlay. */
+
+/* Task 5: Fixed button */
+
+.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Fixed elements are removed from normal document flow.
+   They do not keep their original space. */
+
+/* Task 6: Sticky header */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 15px;
+    background-color: #1e293b;
+    color: white;
+}
+
+.header nav a {
+    display: inline-block;
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Sticky header stays at the top while scrolling.
+   Adding overflow:hidden to an ancestor can change its scroll container.
+   Removing overflow restores the expected page scrolling behavior. */
+
+/* Task 7: z-index */
+
+.stack-container {
+    position: relative;
+    height: 250px;
+    margin: 30px 0;
+}
+
+.stack-box {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    padding: 20px;
+    color: white;
+}
+
+.stack-one {
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    z-index: 1;
+}
+
+.stack-two {
+    top: 40px;
+    left: 50px;
+    background-color: green;
+    z-index: 2;
+}
+
+.stack-three {
+    top: 70px;
+    left: 90px;
+    background-color: blue;
+    z-index: 3;
+}
+
+.static-box {
+    position: static;
+    z-index: 5;
+    padding: 15px;
+    background-color: #facc15;
+}
+
+/* z-index does not work on a static element.
+   position:relative makes z-index effective. */
+
+/* Task 8: Anchor links */
+
+section {
+    padding: 25px;
+    margin: 20px 0;
+    background-color: white;
+    scroll-margin-top: 4.5rem;
+}
+
+/* scroll-margin-top prevents headings from hiding under sticky header. */
+
+.section-nav a {
+    display: inline-block;
+    margin: 8px;
+}
+
+.anchor-box {
+    min-height: 120px;
+    padding: 20px;
+    margin: 15px 0;
+    background-color: #e0f2fe;
+}
+
+/* Task 9: Debug challenge */
+
+/* Mistake 1: Sticky header needs top:0 for the required sticky position. */
+/* Mistake 2: top:10 was missing px. Correct: top:10px. */
+/* Mistake 3: Missing semicolon after position:relative. */
+/* Mistake 4: translate(-50% -50%) was missing a comma. */
+/* Mistake 5: z-index:high is invalid. Use a number. */
+/* Mistake 6: position:center is invalid. Use relative or another valid value. */
+/* Mistake 7: display:inline_block is invalid. Correct: inline-block. */
+
+.debug-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #334155;
+    color: white;
+    padding: 10px;
+}
+
+.debug-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    margin: 20px 0;
+    background-color: #ddd;
+}
+
+.debug-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+}
+
+.debug-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+.debug-box {
+    position: relative;
+    display: inline-block;
+    padding: 15px;
+    background-color: #facc15;
+}
+
+/* Footer */
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+}
