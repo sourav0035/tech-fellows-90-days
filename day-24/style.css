@@ -1,0 +1,55 @@
+
+.highlight {
+    background-color: yellow;
+}
+
+.big {
+    font-size: 25px;
+}
+
+.hidden {
+    display: none;
+}
+
+.warning {
+    color: red;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#colorBox, #hoverBox {
+    padding: 20px;
+    margin: 10px 0;
+    background-color: lightblue;
+}
+
+#parent {
+    background-color: lightgray;
+    padding: 25px;
+    margin: 10px 0;
+}
+
+#child {
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+#productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-card {
+    border: 1px solid gray;
+    padding: 12px;
+    margin: 5px;
+}
