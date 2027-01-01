@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 25 - JavaScript Practice</title>
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: white;
+            color: black;
+        }
+
+        section {
+            border: 1px solid #aaa;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 7px 12px;
+            cursor: pointer;
+        }
+
+        input, select {
+            margin: 5px;
+            padding: 7px;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .done {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Day 25: JavaScript Practice</h1>
+
+    <section>
+        <h2>Task 1: localStorage Basics</h2>
+        <p id="welcome"></p>
+        <button id="forgetBtn">Forget Me</button>
+        <p id="missingKey"></p>
+    </section>
+
+    <section>
+        <h2>Task 2: Storage Holds Text</h2>
+        <p id="storageTypes"></p>
+        <p id="storageBug"></p>
+    </section>
+
+    <section>
+        <h2>Task 3: JSON Objects and Arrays</h2>
+        <p id="jsonOutput"></p>
+    </section>
+
+    <section>
+        <h2>Task 4: Try / Catch and Helpers</h2>
+        <p id="errorOutput"></p>
+        <p id="helperOutput"></p>
+    </section>
+
+    <section>
+        <h2>Task 5: localStorage vs sessionStorage</h2>
+        <p>Saved clicks: <span id="clickCount">0</span></p>
+        <button id="clickBtn">Increase Clicks</button>
+        <button id="resetClickBtn">Reset Clicks</button>
+        <p>Visits this session: <span id="visitCount">0</span></p>
+    </section>
+
+    <section>
+        <h2>Task 6: Theme Persistence</h2>
+        <button id="themeBtn">Enable Dark Mode</button>
+    </section>
+
+    <section>
+        <h2>Task 7: To-do App</h2>
+        <form id="todoForm">
+            <input type="text" id="todoInput" placeholder="Enter a task">
+            <button type="submit">Add Task</button>
+        </form>
+
+        <p id="todoError" class="error"></p>
+        <p id="itemsLeft">0 items left</p>
+
+        <button class="filterBtn" data-filter="all">All</button>
+        <button class="filterBtn" data-filter="active">Active</button>
+        <button class="filterBtn" data-filter="done">Done</button>
+        <button id="clearCompleted">Clear Completed</button>
+
+        <ul id="todoList"></ul>
+    </section>
+
+    <section>
+        <h2>Task 8: Dates</h2>
+        <p id="dateOutput"></p>
+
+        <label for="birthday">Enter your date of birth:</label>
+        <input type="date" id="birthday">
+        <button id="ageBtn">Calculate Age</button>
+        <p id="ageOutput"></p>
+    </section>
+
+    <section>
+        <h2>Task 9: Timers</h2>
+        <h3 id="clock"></h3>
+        <button id="copyBtn">Show Copied Message</button>
+        <p id="copiedMessage"></p>
+
+        <h3>Countdown: <span id="countdown">10</span></h3>
+        <button id="startTimer">Start</button>
+        <button id="stopTimer">Stop</button>
+    </section>
+
+    <section>
+        <h2>Task 10: FormData</h2>
+
+        <form id="detailsForm">
+            <label>Name:
+                <input type="text" name="name" required>
+            </label><br>
+
+            <label>Email:
+                <input type="email" name="email" required>
+            </label><br>
+
+            <p>Gender:</p>
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+
+            <p>Skills:</p>
+            <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+            <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+
+            <p>Course:</p>
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="BBA">BBA</option>
+            </select><br>
+
+            <button type="submit">Submit Form</button>
+        </form>
+
+        <h3>Form Summary</h3>
+        <p id="formSummary"></p>
+        <h3>Saved Submissions</h3>
+        <ul id="savedSubmissions"></ul>
+    </section>
+
+    <section>
+        <h2>Task 11: Custom Validation</h2>
+
+        <form id="passwordForm">
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter password"
+                required
+                minlength="8"
+            >
+            <button type="submit">Check Password</button>
+        </form>
+
+        <p id="passwordError" class="error"></p>
+    </section>
+
+    <section>
+        <h2>Task 12: Debug Challenge</h2>
+        <p>Check the corrected debug challenge in the browser console.</p>
+    </section>
+
+</body>
+</html>
